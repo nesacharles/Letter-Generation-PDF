@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment — never commit secrets
+.env
+
+# Generated output
+output/
+!output/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Claude Code local config
+.claude/
+
+# Nested GitHub clone (used only for remote URL reference)
+Letter-Generation-PDF/
+
+# macOS
+.DS_Store

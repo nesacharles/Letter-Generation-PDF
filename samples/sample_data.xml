@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MemberLetter>
+    <MemberId>M-00012345</MemberId>
+    <MemberName>Jane Doe</MemberName>
+    <MemberAddressLine1>123 Wellness Way</MemberAddressLine1>
+    <MemberAddressLine2>Apt 7B</MemberAddressLine2>
+    <MemberCity>Springfield</MemberCity>
+    <MemberState>IL</MemberState>
+    <MemberZip>62704</MemberZip>
+    <LetterDate>May 14, 2026</LetterDate>
+    <PlanName>HealthFirst Gold PPO</PlanName>
+    <EffectiveDate>June 1, 2026</EffectiveDate>
+    <ProviderName>Dr. Alex Morgan</ProviderName>
+    <ServiceDescription>Annual wellness visit</ServiceDescription>
+    <CallbackPhone>1-800-555-0142</CallbackPhone>
+</MemberLetter>
